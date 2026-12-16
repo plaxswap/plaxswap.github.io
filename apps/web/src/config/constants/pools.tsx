@@ -1172,6 +1172,19 @@ export const livePools: Pool.SerializedPoolConfig<SerializedWrappedToken>[] = [
     // version: 3,
   },
   {
+    sousId: 432,
+    stakingToken: bscTokens.dshare,
+    earningToken: bscTokens.usdt,
+    contractAddress: {
+      137: '0x70a294eE7D3f3451d1D7b0D776bf848810aAecb3',
+      80001: '',
+    },
+    poolCategory: PoolCategory.CORE,
+    tokenPerBlock: '0.000017',
+    isUpcoming: false,
+    // version: 3,
+  },
+  {
     sousId: 429,
     stakingToken: bscTokens.dshare,
     earningToken: bscTokens.usdcoin,
